@@ -1,0 +1,11 @@
+1. Cria conta gratis em github.com e clica em "New repository" (nome: fakeawk, Public ou Private) -> Create.
+2. Na pagina do repositorio clica "uploading an existing file" e arrasta para la TODO o conteudo desta pasta
+   (inclui a pasta .github, que e escondida). Clica "Commit changes".
+   - Se a pasta .github nao tiver subido: "Add file > Create new file", escreve
+     .github/workflows/build.yml e cola la o conteudo do ficheiro com esse nome.
+3. Vai ao separador "Actions". Espera 2-4 minutos ate aparecer um visto verde.
+4. Abre essa execucao, em "Artifacts" clica em "fakeawk-mod" (descarrega um .zip).
+5. Dentro do .zip esta o fakeawk-1.0.0.jar -> arrasta para a pasta de mods.
+
+No CurseForge: cria perfil Minecraft 1.21.1 + Fabric, instala o mod "Fabric API" (pesquisa no CurseForge),
+abre a pasta do perfil e arrasta o .jar para a pasta "mods".
